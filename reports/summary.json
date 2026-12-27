@@ -1,0 +1,58 @@
+{
+  "data_quality": {
+    "raw_rows": 541909,
+    "eligible_rows": 530104,
+    "excluded_rows": 11805,
+    "complete_days": 372,
+    "zero_recorded_days": 69,
+    "start": "2010-12-02",
+    "end": "2011-12-08"
+  },
+  "selected_model": "hist_gradient_boosting",
+  "validation_start": "2011-09-02",
+  "validation_end": "2011-10-27",
+  "test_start": "2011-10-28",
+  "test_end": "2011-12-08",
+  "validation": [
+    {
+      "model": "hist_gradient_boosting",
+      "mae": 6243.852550752253,
+      "rmse": 8622.838320993715,
+      "wape_pct": 31.767622981530852
+    },
+    {
+      "model": "ridge",
+      "mae": 6521.500087288473,
+      "rmse": 8952.466657440364,
+      "wape_pct": 33.180244786856925
+    },
+    {
+      "model": "seasonal_naive",
+      "mae": 6989.875,
+      "rmse": 9938.611130154382,
+      "wape_pct": 35.56325391785163
+    }
+  ],
+  "test": [
+    {
+      "model": "hist_gradient_boosting",
+      "mae": 5448.20286497794,
+      "rmse": 7466.487894835688,
+      "wape_pct": 21.992355431527148
+    },
+    {
+      "model": "ridge",
+      "mae": 5969.520784503977,
+      "rmse": 7460.541956947711,
+      "wape_pct": 24.09672071732443
+    },
+    {
+      "model": "seasonal_naive",
+      "mae": 5995.809523809524,
+      "rmse": 7857.7156622374305,
+      "wape_pct": 24.202838516713072
+    }
+  ],
+  "validation_abs_error_p90": 14362.982689753484,
+  "holdout_band_coverage": 0.9285714285714286
+}
